@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa Laxmi Car & Bike Washing Center</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #007bff; --dark: #1a1a1a; --light: #f8f9fa; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--light); overflow-x: hidden; }
+
+        nav {
+            background: white; padding: 15px 5%; display: flex; justify-content: space-between;
+            align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000;
+        }
+        .logo-box { display: flex; align-items: center; gap: 10px; }
+        .logo-circle { width: 45px; height: 45px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+        
+        .hero {
+            height: 40vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=1200');
+            background-size: cover; background-position: center; display: flex; align-items: center;
+            justify-content: center; text-align: center; color: white;
+        }
+
+        .section-title { text-align: center; margin: 40px 0 20px; font-weight: 700; font-size: 2rem; }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px; padding: 0 5% 40px;
+        }
+        .gallery-item {
+            height: 250px; border-radius: 15px; overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); position: relative;
+        }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .label { position: absolute; bottom: 0; width: 100%; background: rgba(0,123,255,0.8); color: white; padding: 8px; text-align: center; font-weight: 600; }
+
+        /* Map Section */
+        .map-section { padding: 20px 5% 50px; text-align: center; }
+        .map-wrapper { 
+            width: 100%; height: 350px; border-radius: 20px; overflow: hidden; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1); margin-bottom: 15px;
+        }
+        iframe { width: 100%; height: 100%; border: 0; }
+
+        .btn-map { 
+            display: inline-flex; align-items: center; gap: 10px;
+            background: #4285F4; color: white; padding: 12px 25px; border-radius: 30px; 
+            text-decoration: none; font-weight: 600; box-shadow: 0 4px 10px rgba(66,133,244,0.3);
+        }
+
+        .main-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; padding: 20px 5%; }
+        .card { background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+        .fab-container { position: fixed; bottom: 25px; right: 25px; display: flex; flex-direction: column; gap: 12px; z-index: 2000; }
+        .fab { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; text-decoration: none; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: 0.3s; }
+        .whatsapp { background: #25d366; }
+        .phone { background: var(--primary); }
+
+        footer { background: var(--dark); color: white; text-align: center; padding: 25px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-box">
+            <div class="logo-circle"><i class="fas fa-car-wash"></i></div>
+            <div>
+                <h2 style="font-size: 1.1rem; color: var(--primary); line-height: 1;">MAA LAXMI</h2>
+                <p style="font-size: 0.7rem; color: #666;">WASHING CENTER</p>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content" data-aos="zoom-in">
+            <h1>Chamkayen Apni Gaadi!</h1>
+            <p>Patna ka sabse bharosemand Car & Bike Washing Center</p>
+        </div>
+    </section>
+
+    <h2 class="section-title" data-aos="fade-up">Our Services</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item" data-aos="fade-up">
+            <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d59085?w=600" alt="Car Wash">
+            <div class="label">Full Car Wash</div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+            <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?w=600" alt="Bike Wash">
+            <div class="label">Bike Foam Cleaning</div>
+        </div>
+        <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+            <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=600" alt="Interior">
+            <div class="label">Interior Deep Clean</div>
+        </div>
+    </div>
+
+    <h2 class="section-title" data-aos="fade-up">Find Us on Map</h2>
+    <div class="map-section" data-aos="fade-up">
+        <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3597.770954316315!2d85.12349071501905!3d25.61250108370503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed590064228c69%3A0xae6389d29de9ce69!2sMaa%20Laxmi%20Car%20%26%20Bike%20Washing%20Center!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <a href="https://maps.app.goo.gl/r5j9S8V4v8b8b8b8b" target="_blank" class="btn-map">
+            <i class="fas fa-location-arrow"></i> Shop ka Raasta Dekhein
+        </a>
+    </div>
+
+    <div class="main-container">
+        <div class="card" data-aos="fade-right">
+            <h3><i class="fas fa-clock"></i> Timings</h3>
+            <p style="margin-top:10px;">Monday - Sunday</p>
+            <p><strong>07:30 AM - 06:00 PM</strong></p>
+        </div>
+        <div class="card" data-aos="fade-left">
+            <h3><i class="fas fa-map-pin"></i> Pata</h3>
+            <p style="margin-top:10px;">Sumitra Devi Path, near kathpul, South Mandiri, Kidwaipuri, Patna, Bihar 800001</p>
+        </div>
+    </div>
+
+    <div class="fab-container">
+        <a href="https://wa.me/917070533378" class="fab whatsapp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+917070533378" class="fab phone"><i class="fas fa-phone-alt"></i></a>
+    </div>
+
+    <footer>© 2026 Maa Laxmi Car & Bike Washing Center | Patna</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
